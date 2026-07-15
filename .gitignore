@@ -1,0 +1,9 @@
+# Generated Quay config (contains secrets). Use config-auth0-template.yaml + setup-auth0.sh.
+config/
+
+# Local runtime data
+postgres/
+storage/
+
+# Auth0 setup artifacts
+.tmp/
